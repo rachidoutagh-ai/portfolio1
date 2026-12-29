@@ -176,7 +176,7 @@ function Hero() {
         <div className="hero-image-wrapper">
           <div className="image-border-glow" />
           <div className="image-container">
-            <img src="/photo.jpg" alt={profile.name} className="hero-profile-img" />
+            <img src={`${import.meta.env.BASE_URL}photo.jpg`} alt={profile.name} className="hero-profile-img" />
           </div>
           <div className="tech-floating-badges">
             <div className="floating-badge badge-1"><i className="fa-solid fa-bug text-python" /> QA Testing</div>
